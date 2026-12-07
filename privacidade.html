@@ -20,7 +20,7 @@
 <body>
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="muted">Finanças AI Lab · atualizada em 21 de novembro de 2026</p>
+  <p class="muted">Finanças AI Lab · atualizada em 6 de dezembro de 2026</p>
 
   <p>O Finanças AI Lab é um assistente financeiro pessoal, de uso privado de uma família, que funciona por mensagens no Telegram. Esta página explica quais dados ele usa, quem pode vê-los e o que você pode fazer com eles.</p>
 
@@ -43,7 +43,11 @@
   </ul>
 
   <h2>Onde os dados ficam</h2>
-  <p>Num banco de dados Postgres no Supabase, em servidores em São Paulo. O assistente (feito em n8n) acessa esse banco com um usuário próprio que não consegue passar por cima das regras de acesso: em cada mensagem, o banco só entrega as carteiras de quem está falando.</p>
+  <p>Num banco de dados Postgres no Supabase, em servidores em São Paulo. O assistente (feito em n8n) acessa esse banco com um usuário próprio, que só pode usar um conjunto fechado de funções. Em cada mensagem, essas funções recebem o código da sua conversa no Telegram e só entregam as carteiras de que você participa.</p>
+  <p>Essa proteção depende de a senha desse usuário ficar guardada só no servidor do assistente: quem a tivesse conseguiria pedir os dados de qualquer pessoa. Por isso ela não fica em nenhum outro lugar.</p>
+
+  <h2>Registros técnicos</h2>
+  <p>O servidor do assistente não guarda o conteúdo das mensagens que foram atendidas sem problema. Quando algo dá errado, ele guarda um registro técnico da tentativa, que pode incluir o texto da mensagem, para que o erro possa ser corrigido. Esses registros são apagados automaticamente em até 7 dias.</p>
 
   <h2>Como os dados são usados</h2>
   <ul>
@@ -56,7 +60,7 @@
     <li>Os dados não são vendidos nem compartilhados com terceiros para publicidade ou qualquer outro fim.</li>
     <li>A administradora não tem relatórios, painéis ou números sobre os dados de outras pessoas, nem agregados.</li>
   </ul>
-  <p class="muted">Com transparência: quem administra o banco de dados tecnicamente teria como acessá-lo. Por isso o acesso ao painel do banco é protegido, ninguém consulta dados de outras pessoas no uso normal e todo compartilhamento fica registrado.</p>
+  <p class="muted">Com transparência: quem administra o banco de dados ou o servidor do assistente tecnicamente teria como acessar os dados. Por isso esses acessos são protegidos, ninguém consulta dados de outras pessoas no uso normal e todo compartilhamento fica registrado.</p>
 
   <h2>Cópias de segurança</h2>
   <p>Não existe uma cópia central com os dados de todos. No dia 1 de cada mês, cada pessoa recebe no próprio Telegram um arquivo com os dados dela (os mesmos de "exportar meus dados"); esse arquivo é o backup dela, e ninguém mais recebe uma cópia. Também dá para pedir uma cópia a qualquer momento (veja abaixo).</p>

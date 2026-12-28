@@ -28,6 +28,7 @@
   <ul>
     <li>Só você vê a sua carteira pessoal pelo assistente. Uma carteira conjunta só existe se todos aceitarem.</li>
     <li>Para entender e responder, o assistente usa uma inteligência artificial de outra empresa, a Groq. O que você escreve passa por ela e, na conversa, também um resumo das suas finanças.</li>
+    <li>Ele só guarda uma lembrança sobre você depois que você diz "sim", e você pode ver e apagar todas.</li>
     <li>A conversa é guardada por pouco tempo, para ele não perder o assunto. As fotos não são guardadas, a não ser num registro de erro, por até 7 dias.</li>
     <li>Você pode baixar ou apagar os seus dados quando quiser, pelo próprio assistente.</li>
   </ul>
@@ -40,7 +41,8 @@
     <li>O identificador da sua conversa no Telegram e o seu primeiro nome no Telegram.</li>
     <li>Os lançamentos que você registra: data, descrição, valor, categoria, forma de pagamento e parcelas.</li>
     <li>As metas de economia e os valores guardados nelas.</li>
-    <li>O que você conta no cadastro: como quer ser chamado, renda aproximada e quando ela entra, bancos e cartões que usa (só o nome e os dias de fechamento e vencimento), contas fixas, parcelas e se divide despesas. Tudo pode ser pulado. Não informe número de conta, de cartão ou senha: o assistente não precisa disso.</li>
+    <li>O que você conta no cadastro: como quer ser chamado, renda aproximada e quando ela entra (ou que está sem renda no momento), bancos e cartões que usa (só o nome e os dias de fechamento e vencimento), contas fixas, parcelas e se divide despesas. Tudo pode ser pulado. Não informe número de conta, de cartão ou senha: o assistente não precisa disso.</li>
+    <li>As lembranças que você aceitou (veja abaixo).</li>
     <li>Quais avisos de fatura e de gastos já foram enviados e se você disse que pagou a fatura. Para não receber avisos, mande <code>parar alertas</code>.</li>
     <li>Por pouco tempo, a conversa e o extrato que você enviar (veja abaixo).</li>
     <li>Um registro do que foi compartilhado: convites, aceites, recusas, saídas de carteiras conjuntas, exportações e pedidos para apagar dados.</li>
@@ -48,11 +50,22 @@
 
   <h2>Conversa, fotos e extratos</h2>
   <ul>
-    <li><strong>Conversa.</strong> Você pode pedir conselhos e tirar dúvidas sobre o seu dinheiro. Essa função é liberada aos poucos, pessoa por pessoa. Para entender a continuação do assunto, o assistente usa as mensagens das últimas 24 horas; depois disso elas deixam de ser usadas e são apagadas na limpeza seguinte, que roda uma vez por dia. Sequências longas de números, como as de cartão ou documento, são trocadas por "[número]" antes de guardar.</li>
+    <li><strong>Conversa.</strong> Você pode pedir conselhos e tirar dúvidas sobre o seu dinheiro. Essa função é liberada aos poucos, pessoa por pessoa. Para entender a continuação do assunto, o assistente usa as mensagens recentes; depois de uma hora sem mensagens, ele começa um assunto novo e não usa mais as anteriores. Elas são apagadas depois de 24 horas, na limpeza que roda uma vez por dia. Sequências longas de números, como as de cartão ou documento, são trocadas por "[número]" antes de guardar.</li>
     <li><strong>Fotos de produtos.</strong> Se você mandar a foto ou o print de um produto, a imagem é lida pela inteligência artificial para achar o preço e as parcelas. O assistente não guarda a imagem (fora um eventual registro de erro), só o que foi lido, junto com a conversa.</li>
     <li><strong>Extrato do banco em PDF.</strong> O arquivo é lido pelo próprio assistente e não é guardado (fora um eventual registro de erro). Só as descrições dos lançamentos vão para a inteligência artificial, sem os valores e as datas; os nomes de pessoas que o assistente reconhece no PIX são trocados por "pessoa 1", "pessoa 2". O resultado espera o seu "sim" por até 24 horas; sem ele, nada é registrado e o que foi lido é apagado na limpeza diária.</li>
     <li>As mensagens, fotos e arquivos continuam no seu Telegram até você apagar lá.</li>
   </ul>
+
+  <h2>Lembranças</h2>
+  <ul>
+    <li>Se você contar algo que vale por meses, como dinheiro guardado, um objetivo, uma dívida ou quem paga uma conta, o assistente pode perguntar se deve lembrar. Só vale depois do seu "sim". Essa função acompanha a conversa e também é liberada pessoa por pessoa.</li>
+    <li>Fica guardado o que você escreveu, com as suas palavras; no caso do dinheiro guardado, só o valor. O assistente tenta não sugerir lembranças sobre saúde, religião, política ou documentos, mas pode não reconhecer todos os casos: se a sugestão não parecer boa, responda "não".</li>
+    <li>Sem resposta, a sugestão perde a validade em 24 horas. Se você disser "não", ela fica guardada por até 30 dias, só para ele não perguntar de novo.</li>
+    <li>As lembranças são só suas: quem divide uma carteira conjunta com você não as vê pelo assistente. Elas ficam até você apagar.</li>
+  </ul>
+
+  <h2>Se você estiver passando por um momento difícil</h2>
+  <p>Se o assistente reconhecer que você escreveu sobre não querer viver ou se machucar, ele responde com uma mensagem pronta e os contatos do CVV (188) e do SAMU (192). Nesse caso, a mensagem não vai para a inteligência artificial, não é guardada na conversa e ninguém é avisado. Ele pode não reconhecer todas as formas de dizer isso. Se precisar, ligue 188: é de graça e funciona 24 horas.</p>
 
   <h2>Carteiras: o que é seu e o que é compartilhado</h2>
   <ul>
@@ -79,7 +92,7 @@
     <li>O texto das mensagens que precisam ser interpretadas. Comandos fixos, como "quem vê meus dados", não passam por ela.</li>
     <li>No cadastro, as suas respostas e o seu primeiro nome no Telegram.</li>
     <li>No diagnóstico do mês, os números calculados do seu mês e as contas que se repetem e ainda não apareceram, com o valor do mês anterior.</li>
-    <li>Na conversa, um resumo da sua carteira pessoal: como você quer ser chamado, renda, contas fixas, parcelas, faturas estimadas, metas, totais do mês por categoria e as mensagens recentes. A sua lista de lançamentos não é enviada.</li>
+    <li>Na conversa, um resumo da sua carteira pessoal: como você quer ser chamado, renda, contas fixas, parcelas, faturas estimadas, metas, totais do mês por categoria, as suas lembranças e as mensagens recentes. A sua lista de lançamentos não é enviada.</li>
     <li>As fotos de produtos e as descrições do extrato, como explicado acima.</li>
   </ul>
   <p>A Groq é uma empresa dos Estados Unidos, então esses dados saem do Brasil para serem processados. Segundo a <a href="https://console.groq.com/docs/your-data">documentação dela</a>, os pedidos não são guardados por padrão, mas podem ficar registrados por até 30 dias para investigar falhas ou uso indevido.</p>
@@ -98,8 +111,9 @@
   <h2>Seus direitos e como exercê-los pelo próprio assistente</h2>
   <ul>
     <li><code>quem vê meus dados</code>: mostra quem tem acesso a cada uma das suas carteiras.</li>
-    <li><code>exportar meus dados</code>: envia um arquivo com seus lançamentos, metas, cadastro e o histórico do que foi compartilhado. A conversa recente não entra no arquivo.</li>
-    <li><code>apagar meus dados</code>: apaga para sempre a sua carteira pessoal, o seu cadastro, a conversa e o extrato em espera, depois de pedir confirmação. Se você participa de uma carteira conjunta, ela é arquivada para todos e os seus lançamentos nela ficam sem autor.</li>
+    <li><code>o que você sabe sobre mim</code>: mostra as suas lembranças. Para apagar uma, mande <code>esquece o 1</code> (o número da lista); para apagar todas e a conversa recente, <code>esquece tudo</code>.</li>
+    <li><code>exportar meus dados</code>: envia um arquivo com seus lançamentos, metas, cadastro, lembranças e o histórico do que foi compartilhado. A conversa recente não entra no arquivo.</li>
+    <li><code>apagar meus dados</code>: apaga para sempre a sua carteira pessoal, o seu cadastro, as lembranças, a conversa e o extrato em espera, depois de pedir confirmação. Se você participa de uma carteira conjunta, ela é arquivada para todos e os seus lançamentos nela ficam sem autor.</li>
     <li>Para corrigir um dado ou tirar qualquer dúvida, fale com a Letícia, a administradora do assistente.</li>
   </ul>
 

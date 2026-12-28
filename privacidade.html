@@ -20,9 +20,17 @@
 <body>
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="muted">Finanças AI Lab · atualizada em 6 de dezembro de 2026</p>
+  <p class="muted">Finanças AI Lab · atualizada em 28 de dezembro de 2026</p>
 
   <p>O Finanças AI Lab é um assistente financeiro pessoal, de uso privado de uma família, que funciona por mensagens no Telegram. Esta página explica quais dados ele usa, quem pode vê-los e o que você pode fazer com eles.</p>
+
+  <h2>Em resumo</h2>
+  <ul>
+    <li>Só você vê a sua carteira pessoal pelo assistente. Uma carteira conjunta só existe se todos aceitarem.</li>
+    <li>Para entender e responder, o assistente usa uma inteligência artificial de outra empresa, a Groq. O que você escreve passa por ela e, na conversa, também um resumo das suas finanças.</li>
+    <li>A conversa é guardada por pouco tempo, para ele não perder o assunto. As fotos não são guardadas.</li>
+    <li>Você pode baixar ou apagar os seus dados quando quiser, pelo próprio assistente.</li>
+  </ul>
 
   <h2>Quem pode usar</h2>
   <p>Só as pessoas autorizadas pela administradora do assistente. Quem não está autorizado não consegue registrar nem consultar nada.</p>
@@ -32,7 +40,18 @@
     <li>O identificador da sua conversa no Telegram e o seu primeiro nome no Telegram.</li>
     <li>Os lançamentos que você registra: data, descrição, valor, categoria, forma de pagamento e parcelas.</li>
     <li>As metas de economia e os valores guardados nelas.</li>
+    <li>O que você conta no cadastro: como quer ser chamado, renda aproximada e quando ela entra, bancos e cartões que usa (só o nome e os dias de fechamento e vencimento), contas fixas, parcelas e se divide despesas. Tudo pode ser pulado. Não informe número de conta, de cartão ou senha: o assistente não precisa disso.</li>
+    <li>Quais avisos de fatura e de gastos já foram enviados e se você disse que pagou a fatura. Para não receber avisos, mande <code>parar alertas</code>.</li>
+    <li>Por pouco tempo, a conversa e o extrato que você enviar (veja abaixo).</li>
     <li>Um registro do que foi compartilhado: convites, aceites, recusas, saídas de carteiras conjuntas, exportações e pedidos para apagar dados.</li>
+  </ul>
+
+  <h2>Conversa, fotos e extratos</h2>
+  <ul>
+    <li><strong>Conversa.</strong> Você pode pedir conselhos e tirar dúvidas sobre o seu dinheiro. Essa função é liberada aos poucos, pessoa por pessoa. Para entender a continuação do assunto, o assistente usa as mensagens das últimas 24 horas; depois disso elas deixam de ser usadas e são apagadas na limpeza seguinte, que roda uma vez por dia. Sequências longas de números, como as de cartão ou documento, são trocadas por "[número]" antes de guardar.</li>
+    <li><strong>Fotos de produtos.</strong> Se você mandar a foto ou o print de um produto, a imagem é lida pela inteligência artificial para achar o preço e as parcelas. O assistente não guarda a imagem, só o que foi lido, junto com a conversa.</li>
+    <li><strong>Extrato do banco em PDF.</strong> O arquivo é lido pelo próprio assistente e não é guardado. Só as descrições dos lançamentos vão para a inteligência artificial, sem os valores e as datas; os nomes de pessoas que o assistente reconhece no PIX são trocados por "pessoa 1", "pessoa 2". O resultado espera o seu "sim" por até 24 horas; sem ele, nada é registrado e o que foi lido é apagado na limpeza diária.</li>
+    <li>As mensagens, fotos e arquivos continuam no seu Telegram até você apagar lá.</li>
   </ul>
 
   <h2>Carteiras: o que é seu e o que é compartilhado</h2>
@@ -47,17 +66,28 @@
   <p>Essa proteção depende de a senha desse usuário ficar guardada só no servidor do assistente: quem a tivesse conseguiria pedir os dados de qualquer pessoa. Por isso ela não fica em nenhum outro lugar.</p>
 
   <h2>Registros técnicos</h2>
-  <p>O servidor do assistente não guarda o conteúdo das mensagens que foram atendidas sem problema. Quando algo dá errado, ele guarda um registro técnico da tentativa, que pode incluir o texto da mensagem, para que o erro possa ser corrigido. Esses registros são apagados automaticamente em até 7 dias.</p>
+  <p>O servidor do assistente não guarda o conteúdo das mensagens que foram atendidas sem problema. Quando algo dá errado, ele guarda um registro técnico da tentativa, que pode incluir a mensagem, a foto ou o arquivo enviado e os dados usados para responder, para que o erro possa ser corrigido. Esses registros são apagados automaticamente em até 7 dias.</p>
 
   <h2>Como os dados são usados</h2>
   <ul>
-    <li>Para registrar gastos e receitas, responder consultas, calcular indicadores do mês e acompanhar metas.</li>
-    <li>O texto das mensagens é enviado a um serviço de inteligência artificial (Groq) apenas para entender o pedido e escrever o diagnóstico do mês. As mensagens também passam pelo próprio Telegram.</li>
+    <li>Para registrar gastos e receitas, responder consultas, calcular indicadores do mês, acompanhar metas, avisar sobre faturas e gastos e conversar sobre as suas finanças.</li>
+    <li>As mensagens passam pelo Telegram e seguem as regras dele.</li>
   </ul>
+
+  <h2>O que vai para a inteligência artificial (Groq)</h2>
+  <ul>
+    <li>O texto das mensagens que precisam ser interpretadas. Comandos fixos, como "quem vê meus dados", não passam por ela.</li>
+    <li>No cadastro, as suas respostas e o seu primeiro nome no Telegram.</li>
+    <li>No diagnóstico do mês, os números calculados do seu mês e as contas que se repetem e ainda não apareceram, com o valor do mês anterior.</li>
+    <li>Na conversa, um resumo da sua carteira pessoal: como você quer ser chamado, renda, contas fixas, parcelas, faturas estimadas, metas, totais do mês por categoria e as mensagens recentes. A sua lista de lançamentos não é enviada.</li>
+    <li>As fotos de produtos e as descrições do extrato, como explicado acima.</li>
+  </ul>
+  <p>A Groq é uma empresa dos Estados Unidos, então esses dados saem do Brasil para serem processados. Segundo a <a href="https://console.groq.com/docs/your-data">documentação dela</a>, os pedidos não são guardados por padrão, mas podem ficar registrados por até 30 dias para investigar falhas ou uso indevido.</p>
+  <p>Conselhos escritos por inteligência artificial podem errar. Confira antes de tomar uma decisão importante.</p>
 
   <h2>O que não é feito</h2>
   <ul>
-    <li>Os dados não são vendidos nem compartilhados com terceiros para publicidade ou qualquer outro fim.</li>
+    <li>Os dados não são vendidos nem usados para publicidade. Fora os serviços que fazem o assistente funcionar (Telegram, Groq e Supabase), eles não são passados a ninguém.</li>
     <li>A administradora não tem relatórios, painéis ou números sobre os dados de outras pessoas, nem agregados.</li>
   </ul>
   <p class="muted">Com transparência: quem administra o banco de dados ou o servidor do assistente tecnicamente teria como acessar os dados. Por isso esses acessos são protegidos, ninguém consulta dados de outras pessoas no uso normal e todo compartilhamento fica registrado.</p>
@@ -68,8 +98,8 @@
   <h2>Seus direitos e como exercê-los pelo próprio assistente</h2>
   <ul>
     <li><code>quem vê meus dados</code>: mostra quem tem acesso a cada uma das suas carteiras.</li>
-    <li><code>exportar meus dados</code>: envia um arquivo com todos os seus lançamentos, metas e o histórico do que foi compartilhado.</li>
-    <li><code>apagar meus dados</code>: apaga para sempre a sua carteira pessoal e o seu cadastro, depois de pedir confirmação. Se você participa de uma carteira conjunta, ela é arquivada para todos e os seus lançamentos nela ficam sem autor.</li>
+    <li><code>exportar meus dados</code>: envia um arquivo com seus lançamentos, metas, cadastro e o histórico do que foi compartilhado. A conversa recente não entra no arquivo.</li>
+    <li><code>apagar meus dados</code>: apaga para sempre a sua carteira pessoal, o seu cadastro, a conversa e o extrato em espera, depois de pedir confirmação. Se você participa de uma carteira conjunta, ela é arquivada para todos e os seus lançamentos nela ficam sem autor.</li>
     <li>Para corrigir um dado ou tirar qualquer dúvida, fale com a administradora do assistente. O endereço de contato aparece na tela de autorização do Google.</li>
   </ul>
 

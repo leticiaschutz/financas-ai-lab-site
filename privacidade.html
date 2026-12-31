@@ -20,7 +20,7 @@
 <body>
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="muted">Finanças AI Lab · atualizada em 29 de dezembro de 2026</p>
+  <p class="muted">Finanças AI Lab · atualizada em 31 de dezembro de 2026</p>
 
   <p>O Finanças AI Lab é um assistente financeiro pessoal, de uso privado de uma família, que funciona por mensagens no Telegram. Esta página explica quais dados ele usa, quem pode vê-los e o que você pode fazer com eles.</p>
 
@@ -47,16 +47,17 @@
     <li>As lembranças que você aceitou (veja abaixo).</li>
     <li>O plano que você aprovou para cobrir uma falta de dinheiro, com os passos e as datas. Ele só vale depois do seu "sim", some depois de 24 horas se você não responder, na limpeza diária, e é apagado quando você encerra. Essa função também é liberada pessoa por pessoa.</li>
     <li>Quais avisos de fatura e de gastos já foram enviados e se você disse que pagou a fatura. Para não receber avisos, mande <code>parar alertas</code>.</li>
-    <li>Por pouco tempo, a conversa e o extrato que você enviar (veja abaixo).</li>
+    <li>Do extrato que você enviar: os lançamentos que você aprovar e o saldo de cada conta, com o nome do banco e a data. Da fatura do cartão: as compras, as parcelas, o nome do banco e os dias de fechamento e vencimento.</li>
+    <li>Por pouco tempo, a conversa e o que foi lido do extrato ou da fatura (veja abaixo).</li>
     <li>Uma anotação temporária no servidor do assistente, para ele continuar de onde parou: a pergunta que ficou sem resposta, com o que você já tinha informado, e os filtros da sua última consulta (como "saídas deste mês"). Ela é apagada na limpeza diária, depois de 24 horas sem uso.</li>
     <li>Um registro do que foi compartilhado: convites, aceites, recusas, saídas de carteiras conjuntas, exportações e pedidos para apagar dados.</li>
   </ul>
 
-  <h2>Conversa, fotos e extratos</h2>
+  <h2>Conversa, fotos, extratos e faturas</h2>
   <ul>
     <li><strong>Conversa.</strong> Você pode pedir conselhos e tirar dúvidas sobre o seu dinheiro. Essa função é liberada aos poucos, pessoa por pessoa. Para entender a continuação do assunto, o assistente usa as mensagens recentes; depois de uma hora sem mensagens, ele começa um assunto novo e não usa mais as anteriores. Elas são apagadas depois de 24 horas, na limpeza que roda uma vez por dia. Sequências longas de números, como as de cartão ou documento, são trocadas por "[número]" antes de guardar. Para não perder o assunto, ele também anota os seus pedidos e as respostas que deu, como registros, consultas e metas, pelas mesmas 24 horas. Senhas, números de cartão, pedidos para apagar dados e o conteúdo de arquivos não entram nessa anotação.</li>
     <li><strong>Fotos de produtos.</strong> Se você mandar a foto ou o print de um produto, a imagem é lida pela inteligência artificial para achar o preço e as parcelas. O assistente não guarda a imagem (fora um eventual registro de erro), só o que foi lido, junto com a conversa.</li>
-    <li><strong>Extrato do banco em PDF.</strong> O arquivo é lido pelo próprio assistente e não é guardado (fora um eventual registro de erro). Só as descrições dos lançamentos vão para a inteligência artificial, sem os valores e as datas; os nomes de pessoas que o assistente reconhece no PIX são trocados por "pessoa 1", "pessoa 2". O resultado espera o seu "sim" por até 24 horas; sem ele, nada é registrado e o que foi lido é apagado na limpeza diária.</li>
+    <li><strong>Extrato do banco e fatura do cartão (PDF, OFX ou CSV).</strong> O arquivo é lido pelo próprio assistente e não é guardado (fora um eventual registro de erro). Só as descrições dos lançamentos vão para a inteligência artificial, sem os valores e as datas; os nomes de pessoas que o assistente reconhece no PIX são trocados por "pessoa 1", "pessoa 2". O resultado espera o seu "sim" por até 24 horas; sem ele, nada é registrado e o que foi lido é apagado na limpeza diária. A exceção é o saldo: se o extrato só tiver lançamentos que você já registrou, o assistente atualiza o saldo daquela conta sem perguntar. Um extrato mais recente substitui o saldo anterior.</li>
     <li>As mensagens, fotos e arquivos continuam no seu Telegram até você apagar lá.</li>
   </ul>
 
@@ -96,8 +97,8 @@
     <li>O texto das mensagens que precisam ser interpretadas. Comandos fixos, como "quem vê meus dados", não passam por ela.</li>
     <li>No cadastro, as suas respostas e o seu primeiro nome no Telegram.</li>
     <li>No diagnóstico do mês, os números calculados do seu mês e as contas que se repetem e ainda não apareceram, com o valor do mês anterior.</li>
-    <li>Na conversa, um resumo da sua carteira pessoal: como você quer ser chamado, renda, contas fixas, parcelas, faturas estimadas, metas, totais do mês por categoria, as suas lembranças, o plano aprovado e as mensagens recentes. A sua lista de lançamentos não é enviada.</li>
-    <li>As fotos de produtos e as descrições do extrato, como explicado acima.</li>
+    <li>Na conversa, um resumo da sua carteira pessoal: como você quer ser chamado, renda, contas fixas, parcelas, faturas estimadas, o saldo das contas pelo último extrato, metas, totais do mês por categoria, as suas lembranças, o plano aprovado e as mensagens recentes. A sua lista de lançamentos não é enviada.</li>
+    <li>As fotos de produtos e as descrições do extrato e da fatura, como explicado acima.</li>
   </ul>
   <p>A Groq é uma empresa dos Estados Unidos, então esses dados saem do Brasil para serem processados. Segundo a <a href="https://console.groq.com/docs/your-data">documentação dela</a>, os pedidos não são guardados por padrão, mas podem ficar registrados por até 30 dias para investigar falhas ou uso indevido. Na conta do assistente, a opção de retenção zero está ligada desde 28 de dezembro de 2026: com ela, a Groq informa que deixa de guardar também esses registros, a não ser que a lei exija.</p>
   <p>Conselhos escritos por inteligência artificial podem errar. Confira antes de tomar uma decisão importante.</p>
